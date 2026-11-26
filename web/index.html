@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Умный поиск — Softline Store</title>
+  <link rel="stylesheet" href="/static/app.css?v=6">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">S</span><span>Softline Store<small>умный поиск</small></span></a>
+    <nav class="nav">
+      <a href="/" class="active">Поиск</a>
+      <a href="/analytics">Аналитика поиска</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="hero">
+    <h1>Находим софт и технику <em>по смыслу</em>, а не по буквам</h1>
+    <p class="lead">Понимаем жаргон, опечатки и неправильную раскладку, отличаем «сервер-железо» от «ПО для сервера» и подсказываем, что пригодится вместе с покупкой.</p>
+    <div class="searchbox" id="searchbox">
+      <form class="search-form" id="form" autocomplete="off">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="text" enterkeyhint="search" placeholder="Например: антивирь для офиса, винда 11 про, сервер…" aria-label="Поиск по каталогу" autofocus>
+        <button type="button" class="clear-btn" id="clear" aria-label="Очистить">×</button>
+        <button class="btn" type="submit">Найти</button>
+      </form>
+      <div class="suggest" id="suggest" role="listbox"></div>
+    </div>
+    <div class="examples" id="examples">
+      <span class="lbl">Попробуйте:</span>
+    </div>
+  </section>
+
+  <section id="results"></section>
+
+  <section id="landing">
+    <div class="features">
+      <div class="feature"><div class="ic">🧠</div><h4>Понимает смысл</h4><p>«сервер» — это оборудование, а «ПО для сервера» — программы. Описательные запросы («подключаться к компьютеру из дома») разбирает нейросеть.</p></div>
+      <div class="feature"><div class="ic">⌨️</div><h4>Прощает ошибки</h4><p>Опечатки, транслит («астра линукс»), раскладка («cthdth»), жаргон («антивирь», «винда», «мдаемон»).</p></div>
+      <div class="feature"><div class="ic">🛒</div><h4>Помогает докупить</h4><p>«Часто покупают вместе», аналоги, акции и сравнение цены с конкурентами прямо в выдаче.</p></div>
+      <div class="feature"><div class="ic">📊</div><h4>Учится на запросах</h4><p>Журнал запросов, доля пустых выдач и «пробелы каталога» — в разделе аналитики.</p></div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js?v=7"></script>
+</body>
+</html>

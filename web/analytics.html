@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аналитика поиска — Softline Store</title>
+  <link rel="stylesheet" href="/static/app.css?v=6">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">S</span><span>Softline Store<small>умный поиск</small></span></a>
+    <nav class="nav">
+      <a href="/">Поиск</a>
+      <a href="/analytics" class="active">Аналитика поиска</a>
+    </nav>
+    <div class="spacer"></div>
+    <button class="btn sm ghost" id="refresh">Обновить</button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" style="padding-bottom:12px">
+    <h1 style="font-size:40px">Что ищут клиенты — <em>и чего не находят</em></h1>
+    <p class="lead">Журнал запросов показывает спрос, пустые выдачи и пробелы каталога. Эти данные можно сразу передать категорийным менеджерам.</p>
+  </section>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="cols2">
+    <div class="panel"><h3>Запросы по дням</h3><p class="hint">Наведите на столбец, чтобы увидеть долю запросов без точного результата</p><div id="byday"></div></div>
+    <div class="panel"><h3>Распознанные намерения</h3><p class="hint">В какие разделы каталога ведут запросы</p><div class="bars" id="intents"></div></div>
+  </div>
+  <div class="cols2">
+    <div class="panel"><h3>Популярные запросы</h3><p class="hint">Частота и доля «слабых» выдач</p><table class="t" id="top"></table></div>
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+        <div><h3>Пробелы каталога</h3><p class="hint">Запросы без точного результата — кандидаты на пополнение ассортимента или словаря синонимов</p></div>
+        <a class="btn sm ghost" href="/api/analytics/gaps.csv">CSV</a>
+      </div>
+      <table class="t" id="gaps"></table>
+    </div>
+  </div>
+  <div class="cols2">
+    <div class="panel"><h3>Исправленные запросы</h3><p class="hint">Опечатки, раскладка и жаргон, которые поиск понял сам</p><table class="t" id="fixes"></table></div>
+    <div class="panel"><h3>Самые кликабельные товары</h3><p class="hint">По переходам из выдачи, подсказок и блоков допродажи</p><table class="t" id="clicked"></table></div>
+  </div>
+
+  <div class="panel" style="margin:16px 0 64px">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><h3>Качество поиска</h3><p class="hint" style="margin:0">Эталонная выборка заказчика (запрос → целевой товар) и проверки из ТЗ: жаргон, опечатки, раскладка, намерение</p></div>
+      <button class="btn sm" id="runEval">Запустить проверку</button>
+    </div>
+    <div id="eval" style="margin-top:16px"></div>
+  </div>
+</main>
+<script src="/static/analytics.js?v=6"></script>
+</body>
+</html>

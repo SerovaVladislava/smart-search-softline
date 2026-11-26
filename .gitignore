@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Секреты — никогда не коммитить
+.env
+*.env
+.claude/settings.local.json
+
+# Кэш: в репозитории только нейросеть e5 и готовые векторы карточек (через Git LFS).
+# index.pkl пересобирается на месте, analytics.db содержит реальные запросы пользователей.
+cache/*
+!cache/models/
+cache/models/*
+!cache/models/multilingual-e5-small/
+cache/models/multilingual-e5-small/.cache/
+!cache/emb_e5.npy
+!cache/emb_e5.json
+!cache/emb_e5_hashes.json
+
+# Временные файлы
+*.part
+*.log

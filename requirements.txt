@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn>=0.29
+lxml>=5.0
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+snowballstemmer>=2.2
+rapidfuzz>=3.6
+openpyxl>=3.1
+# смысловой поиск (нейросеть)
+torch>=2.1
+transformers>=4.40
+huggingface_hub>=0.20
